@@ -1,7 +1,8 @@
 Welcome to the MyVue_web wiki!
 本项目采用vue2.6,vue-cli3架构，使用了axios,vuex,vue-router,vant
-![登录界面](http://m.qpic.cn/psc?/V5291Pt944vGI6035cbU234hz53UycII/45NBuzDIW489QBoVep5mcXSs3zPDW0LHwpVIgqfTu5dWdHegl9vLIurqrNyQq4UK4bKrwlegJje87mv0GBWbjIuKYSsv5LvKBSQKzu3nhlE!/b&bo=OgOwAzoDsAMBGT4!&rf=viewer_4)
 ![侧滑菜单（原生JS实现）](http://m.qpic.cn/psc?/V5291Pt944vGI6035cbU234hz53UycII/ruAMsa53pVQWN7FLK88i5srxVwWTMFvL7fOAj5QMK9wXz42Gl3Pr4j6J3aBMa9UTTlCcVaa3pJXbuvH*X3fWcyBLeQqeHndyupv3rrB.2BU!/mnull&bo=OgOwAzoDsAMBCS4!&rf=photolist&t=5)
+![登录界面](http://m.qpic.cn/psc?/V5291Pt944vGI6035cbU234hz53UycII/45NBuzDIW489QBoVep5mcXSs3zPDW0LHwpVIgqfTu5dWdHegl9vLIurqrNyQq4UK4bKrwlegJje87mv0GBWbjIuKYSsv5LvKBSQKzu3nhlE!/b&bo=OgOwAzoDsAMBGT4!&rf=viewer_4)
+
 ![图片浏览](http://m.qpic.cn/psc?/V5291Pt944vGI6035cbU234hz53UycII/45NBuzDIW489QBoVep5mcXSs3zPDW0LHwpVIgqfTu5eKV9mQkanwdb8KJoOk36u6QeqJlvmH3h100PP5zFNnTNy5dqCpZMoIL*h8oUkTILE!/b&bo=OgOwAzoDsAMBGT4!&rf=viewer_4)
 ![](http://m.qpic.cn/psc?/V5291Pt944vGI6035cbU234hz53UycII/45NBuzDIW489QBoVep5mcbapOwTFvOJ71hEP9lHGTMyZAZoasZDWQY*XaRTC6mFC7ZnrCJIwdZZAdPe5u6pnXga0qsS5noIO6iTDgeNAtk0!/b&bo=OgOwAwAAAAABF7o!&rf=viewer_4)
 ![天气预报](http://m.qpic.cn/psc?/V5291Pt944vGI6035cbU234hz53UycII/45NBuzDIW489QBoVep5mcabpeIRGHLJoXwykmhI*rcsrwxPZmErk*OisVIYnlwA2ItaBBNbWl10xpYmihWugHRY.Jjm7hhFqTP3A7BpoM3s!/b&bo=OgOwAzoDsAMBGT4!&rf=viewer_4)
